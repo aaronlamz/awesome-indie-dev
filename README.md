@@ -65,6 +65,7 @@ Way To Build Serverless Apps](https://cn.serverless.com/)
 - [GPT-3 Demo - ChatGPT, AI and GPT-3 Apps and use cases. ](https://gpt3demo.com/map)
 - [playgroundai - Make any image you can imagine with just text](https://playgroundai.com)
 - [powerfulwebsites.online - A curated directory of highly useful, viral, and hidden tools across the internet with Quiz and AI-assistant](https://powerfulwebsites.online/)
+- [IMBA Wallet Agent MCP - MIT-licensed hosted MCP servers (keyless docs + Ed25519 prepaid spend, zero crypto-withdrawal endpoints) and OpenAPI 3.0.3 for virtual Visa/Mastercard cards, 150+ country travel eSIMs, and 20,000+ gift cards](https://github.com/IMBAwallet/agent-mcp)
 
 ## Contributing
 Feel free to PR
