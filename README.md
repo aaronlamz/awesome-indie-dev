@@ -51,6 +51,7 @@ Way To Build Serverless Apps](https://cn.serverless.com/)
 - [diagrams.net - Drawing Tools](https://app.diagrams.net/)
 - [happyhues - Happy Hues is a color palette inspiration site that acts as a real world example as to how the colors could be used in your design projects.](https://www.happyhues.co/)
 - [Kite - Design tool your AI agents and your team share: Claude, Cursor or Codex draw editable layers over MCP in the same canvas, free plan](https://kite.new/)
+- [FrameSprite - Generate transparent animated 2D game sprite sheets from a single character image](https://www.framesprite.com/)
 
 ### Music
 - [uppbeat.io - Free music for creators](https://uppbeat.io/)
