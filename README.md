@@ -63,6 +63,7 @@ Way To Build Serverless Apps](https://cn.serverless.com/)
 - [emoji-cheat-sheet - Github emoji cheat sheet](https://github.com/ikatyang/emoji-cheat-sheet#table-of-contents)
 
 ### AI
+- [Health Vietnam - Free clinical & WHO Asia-Pacific nutrition calculators, 5 installable AI agent SKILL.md playbooks, and zero-auth Remote MCP across a 15-language directory](https://github.com/healthvietnam/healthvietnam.com)
 - [GPT-3 Demo - ChatGPT, AI and GPT-3 Apps and use cases. ](https://gpt3demo.com/map)
 - [playgroundai - Make any image you can imagine with just text](https://playgroundai.com)
 - [powerfulwebsites.online - A curated directory of highly useful, viral, and hidden tools across the internet with Quiz and AI-assistant](https://powerfulwebsites.online/)
