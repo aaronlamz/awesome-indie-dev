@@ -69,6 +69,7 @@ Way To Build Serverless Apps](https://cn.serverless.com/)
 - [powerfulwebsites.online - A curated directory of highly useful, viral, and hidden tools across the internet with Quiz and AI-assistant](https://powerfulwebsites.online/)
 - [IMBA Wallet Agent MCP - MIT-licensed hosted MCP servers (keyless docs + Ed25519 prepaid spend, zero crypto-withdrawal endpoints) and OpenAPI 3.0.3 for virtual Visa/Mastercard cards, 150+ country travel eSIMs, and 20,000+ gift cards](https://github.com/IMBAwallet/agent-mcp)
 - [SpokesX - AI spokesperson video creation and marketing workspace with reusable AIGC actors, pre-run credit quotes, direct MP4 downloads ($49/mo+), and 6 free no-signup video planning tools](https://www.spokesx.com/)
+- [Magic Hour - Browser-based AI video, image, and audio creation and editing platform for creators and teams, with a free tier, REST API, and official SDKs](https://magichour.ai/)
 
 ## Contributing
 Feel free to PR
