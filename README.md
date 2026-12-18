@@ -22,6 +22,7 @@
 ### Community
 - [indiehackers](https://www.indiehackers.com/)
 - [RadarMakers - Free launch directory where indie makers list their products and collect ratings and comments](https://radarmakers.com/)
+- [CodeTrendy - Directory where builders list and discover new startups, dev tools and online products](https://codetrendy.com/)
 
 ### iOS
 - [The swift programming language book](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/)
