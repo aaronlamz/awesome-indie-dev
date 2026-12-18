@@ -53,6 +53,7 @@ Way To Build Serverless Apps](https://cn.serverless.com/)
 - [happyhues - Happy Hues is a color palette inspiration site that acts as a real world example as to how the colors could be used in your design projects.](https://www.happyhues.co/)
 - [Kite - Design tool your AI agents and your team share: Claude, Cursor or Codex draw editable layers over MCP in the same canvas, free plan](https://kite.new/)
 - [FrameSprite - Generate transparent animated 2D game sprite sheets from a single character image](https://www.framesprite.com/)
+- [500Toolbox Remove Background - Free AI background remover for product photos and designs](https://www.500toolbox.com/tools/image/remove-background)
 - [LaunchReel - Zero-upload browser 3D screen recorder & MP4 product demo studio powered by WebCodecs](https://suyuelab.com/launchreel/?ref=awesome_indie_dev)
 
 ### Music
