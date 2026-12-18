@@ -21,6 +21,8 @@
 
 ### Community
 - [indiehackers](https://www.indiehackers.com/)
+- [RadarMakers - Free launch directory where indie makers list their products and collect ratings and comments](https://radarmakers.com/)
+- [CodeTrendy - Directory where builders list and discover new startups, dev tools and online products](https://codetrendy.com/)
 
 ### iOS
 - [The swift programming language book](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/)
@@ -49,19 +51,30 @@ Way To Build Serverless Apps](https://cn.serverless.com/)
 - [unDraw - Illustration materials](https://undraw.co/illustrations)
 - [diagrams.net - Drawing Tools](https://app.diagrams.net/)
 - [happyhues - Happy Hues is a color palette inspiration site that acts as a real world example as to how the colors could be used in your design projects.](https://www.happyhues.co/)
+- [Kite - Design tool your AI agents and your team share: Claude, Cursor or Codex draw editable layers over MCP in the same canvas, free plan](https://kite.new/)
+- [FrameSprite - Generate transparent animated 2D game sprite sheets from a single character image](https://www.framesprite.com/)
+- [LaunchReel - Zero-upload browser 3D screen recorder & MP4 product demo studio powered by WebCodecs](https://suyuelab.com/launchreel/?ref=awesome_indie_dev)
 
 ### Music
 - [uppbeat.io - Free music for creators](https://uppbeat.io/)
 - [No Stairs Please - Live-music venue directory and drive-time tour-routing map for independent bands across the US and British Columbia](https://nostairsplease.com/)
+- [StagePeek - Interactive 2D & 3D concert seat-view simulator for 201 global venues](https://stagepeek.live/)
+- [Audio Visualizer Online - Free zero-upload browser WebCodecs + WebGL2 audio visualizer, spectrogram, and LUFS loudness meter](https://audiovisualizeronline.com/)
 
 ### Github
 - [shields.io - Github Custom Badge Generator](https://shields.io/)
 - [emoji-cheat-sheet - Github emoji cheat sheet](https://github.com/ikatyang/emoji-cheat-sheet#table-of-contents)
 
 ### AI
+- [Health Vietnam - Free clinical & WHO Asia-Pacific nutrition calculators, 5 installable AI agent SKILL.md playbooks, and zero-auth Remote MCP across a 15-language directory](https://github.com/healthvietnam/healthvietnam.com)
 - [GPT-3 Demo - ChatGPT, AI and GPT-3 Apps and use cases. ](https://gpt3demo.com/map)
 - [playgroundai - Make any image you can imagine with just text](https://playgroundai.com)
 - [powerfulwebsites.online - A curated directory of highly useful, viral, and hidden tools across the internet with Quiz and AI-assistant](https://powerfulwebsites.online/)
+- [IMBA Wallet Agent MCP - MIT-licensed hosted MCP servers (keyless docs + Ed25519 prepaid spend, zero crypto-withdrawal endpoints) and OpenAPI 3.0.3 for virtual Visa/Mastercard cards, 150+ country travel eSIMs, and 20,000+ gift cards](https://github.com/IMBAwallet/agent-mcp)
+- [SpokesX - AI spokesperson video creation and marketing workspace with reusable AIGC actors, pre-run credit quotes, direct MP4 downloads ($49/mo+), and 6 free no-signup video planning tools](https://www.spokesx.com/)
+- [Magic Hour - Browser-based AI video, image, and audio creation and editing platform for creators and teams, with a free tier, REST API, and official SDKs](https://magichour.ai/)
+
+- [FairValid MCP - Hosted email verification and FairMatch lead search for agent workflows, with OAuth or API-key authentication and shared free/paid workspace credits](https://fairvalid.com/help/mcp)
 
 ## Contributing
 Feel free to PR
