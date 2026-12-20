@@ -26,6 +26,7 @@
 
 ### iOS
 - [The swift programming language book](https://docs.swift.org/swift-book/documentation/the-swift-programming-language/)
+- [IAP Screenshot Check - Free zero-upload browser checker for iOS App Store In-App Purchase review screenshot dimensions, format, and alpha channel](https://iapscreenshot.com/)
 
 ### HTTPS
 - [acme.sh - Free HTTPS services ](https://github.com/acmesh-official/acme.sh)
