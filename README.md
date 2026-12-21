@@ -77,6 +77,7 @@ Way To Build Serverless Apps](https://cn.serverless.com/)
 - [Magic Hour - Browser-based AI video, image, and audio creation and editing platform for creators and teams, with a free tier, REST API, and official SDKs](https://magichour.ai/)
 
 - [FairValid MCP - Hosted email verification and FairMatch lead search for agent workflows, with OAuth or API-key authentication and shared free/paid workspace credits](https://fairvalid.com/help/mcp)
+- [BulkPublish - Schedule and publish posts, reply to comments and track analytics across 15 social networks, with a free plan and an MIT-licensed MCP server](https://www.bulkpublish.com/)
 
 ## Contributing
 Feel free to PR
