@@ -76,6 +76,7 @@ Way To Build Serverless Apps](https://cn.serverless.com/)
 - [IMBA Wallet Agent MCP - MIT-licensed hosted MCP servers (keyless docs + Ed25519 prepaid spend, zero crypto-withdrawal endpoints) and OpenAPI 3.0.3 for virtual Visa/Mastercard cards, 150+ country travel eSIMs, and 20,000+ gift cards](https://github.com/IMBAwallet/agent-mcp)
 - [SpokesX - AI spokesperson video creation and marketing workspace with reusable AIGC actors, pre-run credit quotes, direct MP4 downloads ($49/mo+), and 6 free no-signup video planning tools](https://www.spokesx.com/)
 - [Magic Hour - Browser-based AI video, image, and audio creation and editing platform for creators and teams, with a free tier, REST API, and official SDKs](https://magichour.ai/)
+- [Maestro - Turn a product brief and reference assets into a narrated, captioned draft with metered generation](https://studio.acedata.cloud/maestro)
 
 - [FairValid MCP - Hosted email verification and FairMatch lead search for agent workflows, with OAuth or API-key authentication and shared free/paid workspace credits](https://fairvalid.com/help/mcp)
 - [BulkPublish - Schedule and publish posts, reply to comments and track analytics across 15 social networks, with a free plan and an MIT-licensed MCP server](https://www.bulkpublish.com/)
