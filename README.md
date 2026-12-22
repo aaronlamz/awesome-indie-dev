@@ -57,6 +57,7 @@ Way To Build Serverless Apps](https://cn.serverless.com/)
 - [FrameSprite - Generate transparent animated 2D game sprite sheets from a single character image](https://www.framesprite.com/)
 - [500Toolbox Remove Background - Free AI background remover for product photos and designs](https://www.500toolbox.com/tools/image/remove-background)
 - [LaunchReel - Zero-upload browser 3D screen recorder & MP4 product demo studio powered by WebCodecs](https://suyuelab.com/launchreel/?ref=awesome_indie_dev)
+- [WebGPU storm clouds - Animated cloud background with lightning flashes for browsers that support WebGPU](https://github.com/anriku-ventures/webgpu-storm-clouds)
 
 ### Music
 - [uppbeat.io - Free music for creators](https://uppbeat.io/)
