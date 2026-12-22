@@ -80,6 +80,7 @@ Way To Build Serverless Apps](https://cn.serverless.com/)
 
 - [FairValid MCP - Hosted email verification and FairMatch lead search for agent workflows, with OAuth or API-key authentication and shared free/paid workspace credits](https://fairvalid.com/help/mcp)
 - [BulkPublish - Schedule and publish posts, reply to comments and track analytics across 15 social networks, with a free plan and an MIT-licensed MCP server](https://www.bulkpublish.com/)
+- [ConvoExport - Export a single ChatGPT or Claude conversation to Markdown, DOCX, or PDF locally in Microsoft Edge, with no account or upload](https://microsoftedge.microsoft.com/addons/detail/akkapiafnelednmcejjeihoggdccbhle)
 
 ## Contributing
 Feel free to PR
