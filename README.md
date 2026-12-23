@@ -41,6 +41,7 @@
 - [Github pages](https://pages.github.com/)
 - [Cloudflare pages](https://pages.cloudflare.com/)
 - [Vercel](https://vercel.com/)
+- [PepeHost - Minecraft server hosting (Java & Bedrock), 7-day free test server, code PEPEHOST10 adds 10% to every top-up](https://pepehost.eu/en/)
 
 ### Server
 - [Serverless CN - The Easy & Open
