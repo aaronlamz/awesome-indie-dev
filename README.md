@@ -84,6 +84,7 @@ Way To Build Serverless Apps](https://cn.serverless.com/)
 - [FairValid MCP - Hosted email verification and FairMatch lead search for agent workflows, with OAuth or API-key authentication and shared free/paid workspace credits](https://fairvalid.com/help/mcp)
 - [BulkPublish - Schedule and publish posts, reply to comments and track analytics across 15 social networks, with a free plan and an MIT-licensed MCP server](https://www.bulkpublish.com/)
 - [ConvoExport - Export a single ChatGPT or Claude conversation to Markdown, DOCX, or PDF locally in Microsoft Edge, with no account or upload](https://microsoftedge.microsoft.com/addons/detail/akkapiafnelednmcejjeihoggdccbhle)
+- [A7s Builder - MIT-licensed, wish-driven AI product generator and SaaS starter built on TanStack Start and Cloudflare Workers (D1, R2, Queues, Containers, cf CLI), with modular auth, Stripe/Dodo/Waffo billing, 8 built-in languages, and A7s Analytics integration](https://github.com/A7s-AI/a7s-builder)
 
 ## Contributing
 Feel free to PR
