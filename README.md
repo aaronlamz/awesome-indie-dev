@@ -45,6 +45,7 @@
 - [PepeHost - Minecraft server hosting (Java & Bedrock), 7-day free test server, code PEPEHOST10 adds 10% to every top-up](https://pepehost.eu/en/)
 
 ### Server
+- [Plandalf - Checkouts, order bumps and upsells for the website you already have, paid into your own Stripe account, free for your first $2k in sales](https://plandalf.com/)
 - [Serverless CN - The Easy & Open
 Way To Build Serverless Apps](https://cn.serverless.com/)
 
