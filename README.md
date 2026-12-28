@@ -89,6 +89,7 @@ Way To Build Serverless Apps](https://cn.serverless.com/)
 - [A7s Builder - MIT-licensed, wish-driven AI product generator and SaaS starter built on TanStack Start and Cloudflare Workers (D1, R2, Queues, Containers, cf CLI), with modular auth, Stripe/Dodo/Waffo billing, 8 built-in languages, and A7s Analytics integration](https://github.com/A7s-AI/a7s-builder)
 - [MartLLM - One API key and a remote MCP server to make videos, pictures, music, speech and text with hundreds of models from your app or AI agent, with a price check before each job](https://martllm.com/?ref=agent:awesome-indie-dev)
 -  [dpeakm](https://dpeakm.com/)  -  Solo  developer's  AI  daily,  blog  and  verified  freebies  collection  (Chinese).
+- [Overdrive Lab Agent - Hosted MCP connector to draft, review, schedule and measure social posts from compatible AI apps, with a paid per-brand plan](https://overdrivelab.com/agents)
 
 ## Contributing
 Feel free to PR
