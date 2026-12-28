@@ -72,6 +72,7 @@ Way To Build Serverless Apps](https://cn.serverless.com/)
 ### Github
 - [shields.io - Github Custom Badge Generator](https://shields.io/)
 - [emoji-cheat-sheet - Github emoji cheat sheet](https://github.com/ikatyang/emoji-cheat-sheet#table-of-contents)
+- [Zipline - Hosted Linux runners for GitHub Actions, $0.001 per vCPU-minute with 12,000 free vCPU-minutes a month](https://zipline.fast/)
 
 ### AI
 - [Health Vietnam - Free clinical & WHO Asia-Pacific nutrition calculators, 5 installable AI agent SKILL.md playbooks, and zero-auth Remote MCP across a 15-language directory](https://github.com/healthvietnam/healthvietnam.com)
