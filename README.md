@@ -94,6 +94,7 @@ Way To Build Serverless Apps](https://cn.serverless.com/)
 - [Overdrive Lab Agent - Hosted MCP connector to draft, review, schedule and measure social posts from compatible AI apps, with a paid per-brand plan](https://overdrivelab.com/agents)
 - [Take Dictation - On-device English speech recognition that types at the cursor on Apple silicon Macs with macOS 26 or later, with a 14-day card-free trial](https://takedictation.com/)
 - [YouTube Transcript Scraper (Apify) - Unofficial API and hosted MCP tool that returns timestamped transcripts of YouTube videos and channels as JSON, billed per video](https://apify.com/johnvc/youtubetranscripts)
+- [Outrun - Prepaid, OpenAI-compatible API for developers, with one key for 100+ text, image, video and speech models](https://outrun.to)
 
 ## Contributing
 Feel free to PR
