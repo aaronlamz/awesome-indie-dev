@@ -49,6 +49,8 @@
 - [Plandalf - Checkouts, order bumps and upsells for the website you already have, paid into your own Stripe account, free for your first $2k in sales](https://plandalf.com/)
 - [Serverless CN - The Easy & Open
 Way To Build Serverless Apps](https://cn.serverless.com/)
+- [Amazon VAT & Settlement Auditor - Local-first Chrome extension and CLI for Amazon EU/UK FBA VAT reconciliation, EU OSS (Art. 369b) vs local warehouse split, UK Windsor Framework XI checks, and FY2026 audit kits](https://amazon-vat.metamirror.club/)
+- [Coupang Rocket Growth & VAT Reconciler - Local-first Chrome extension and CLI for Coupang settlement reconciliation, simplified-to-general conversion inventory input credit (Art. 45), and card-issuance deduction cap checks](https://coupang.metamirror.club/coupang-receipt-expense-guide.html)
 
 ### Design
 - [fontawesome - Icon materials ](https://fontawesome.com/)
