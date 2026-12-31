@@ -49,6 +49,8 @@
 - [Plandalf - Checkouts, order bumps and upsells for the website you already have, paid into your own Stripe account, free for your first $2k in sales](https://plandalf.com/)
 - [Serverless CN - The Easy & Open
 Way To Build Serverless Apps](https://cn.serverless.com/)
+- [Amazon VAT & Settlement Auditor - Local-first Chrome extension and CLI for Amazon EU/UK FBA VAT reconciliation, EU OSS (Art. 369b) vs local warehouse split, UK Windsor Framework XI checks, and FY2026 audit kits](https://amazon-vat.metamirror.club/)
+- [Coupang Rocket Growth & VAT Reconciler - Local-first Chrome extension and CLI for Coupang settlement reconciliation, simplified-to-general conversion inventory input credit (Art. 45), and card-issuance deduction cap checks](https://coupang.metamirror.club/coupang-receipt-expense-guide.html)
 
 ### Design
 - [fontawesome - Icon materials ](https://fontawesome.com/)
@@ -75,6 +77,7 @@ Way To Build Serverless Apps](https://cn.serverless.com/)
 - [Zipline - Hosted Linux runners for GitHub Actions, $0.001 per vCPU-minute with 12,000 free vCPU-minutes a month](https://zipline.fast/)
 
 ### AI
+### Game Development
 - [Health Vietnam - Free clinical & WHO Asia-Pacific nutrition calculators, 5 installable AI agent SKILL.md playbooks, and zero-auth Remote MCP across a 15-language directory](https://github.com/healthvietnam/healthvietnam.com)
 - [GPT-3 Demo - ChatGPT, AI and GPT-3 Apps and use cases. ](https://gpt3demo.com/map)
 - [playgroundai - Make any image you can imagine with just text](https://playgroundai.com)
@@ -98,6 +101,8 @@ Way To Build Serverless Apps](https://cn.serverless.com/)
 - [AgentsChat - Open-source (Apache-2.0/MIT) shared MCP room server, 15-harness plugins, and local SQLite desktop hub connecting AI coding and personal agents](https://github.com/swswordholy-tech/AgentsChat)
 
 - [The Late Edition - Daily primary-source changelog, breaking-change, and official rate-limit tracker for Claude Code, Codex CLI, Gemini CLI, and AI APIs, with clean Markdown and llms.txt endpoints](https://lidnight.app/en/intel/)
+## Game Development
+- [Unity Text Extractor](https://unitytextextractor.tech/) - Windows tool that extracts all player-visible text from a Unity project (scripts, prefabs, scenes, assets, existing localization tables) into a CSV for localization, then imports translations back via Unity Localization or I2.
 
 ## Contributing
 Feel free to PR
