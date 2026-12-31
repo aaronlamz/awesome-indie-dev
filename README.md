@@ -75,6 +75,7 @@ Way To Build Serverless Apps](https://cn.serverless.com/)
 - [Zipline - Hosted Linux runners for GitHub Actions, $0.001 per vCPU-minute with 12,000 free vCPU-minutes a month](https://zipline.fast/)
 
 ### AI
+### Game Development
 - [Health Vietnam - Free clinical & WHO Asia-Pacific nutrition calculators, 5 installable AI agent SKILL.md playbooks, and zero-auth Remote MCP across a 15-language directory](https://github.com/healthvietnam/healthvietnam.com)
 - [GPT-3 Demo - ChatGPT, AI and GPT-3 Apps and use cases. ](https://gpt3demo.com/map)
 - [playgroundai - Make any image you can imagine with just text](https://playgroundai.com)
@@ -96,6 +97,9 @@ Way To Build Serverless Apps](https://cn.serverless.com/)
 - [YouTube Transcript Scraper (Apify) - Unofficial API and hosted MCP tool that returns timestamped transcripts of YouTube videos and channels as JSON, billed per video](https://apify.com/johnvc/youtubetranscripts)
 - [Outrun - Prepaid, OpenAI-compatible API for developers, with one key for 100+ text, image, video and speech models](https://outrun.to)
 - [AgentsChat - Open-source (Apache-2.0/MIT) shared MCP room server, 15-harness plugins, and local SQLite desktop hub connecting AI coding and personal agents](https://github.com/swswordholy-tech/AgentsChat)
+
+## Game Development
+- [Unity Text Extractor](https://unitytextextractor.tech/) - Windows tool that extracts all player-visible text from a Unity project (scripts, prefabs, scenes, assets, existing localization tables) into a CSV for localization, then imports translations back via Unity Localization or I2.
 
 ## Contributing
 Feel free to PR
