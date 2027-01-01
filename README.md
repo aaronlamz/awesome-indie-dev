@@ -21,6 +21,7 @@
 
 ### Community
 - [indiehackers](https://www.indiehackers.com/)
+- [AffiliList](https://www.affililist.com/submit) - Curated directory of 1,000+ verified SaaS, AI, and tech affiliate programs with commission rates and cookie windows.
 - [RadarMakers - Free launch directory where indie makers list their products and collect ratings and comments](https://radarmakers.com/)
 - [CodeTrendy - Directory where builders list and discover new startups, dev tools and online products](https://codetrendy.com/)
 
