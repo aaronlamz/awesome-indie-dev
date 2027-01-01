@@ -30,6 +30,7 @@
 - [Sidefill - Safari extension that lays out phone-width pages across the full width of the iPhone Duo outer display](https://apps.apple.com/app/id6830004679)
 - [Sidefill Clear - On-device Safari ad and tracker blocker for iOS 26+ using bundled EasyList and EasyPrivacy rules, with full-width iPhone Duo outer-display page layout](https://apps.apple.com/app/id6848483855)
 - [AI Health Export - Export personal Apple Health data to CSV on iPhone and iPad, with the most recent seven days available on the free plan](https://apps.apple.com/us/app/ai-health-export/id6754156359)
+- [PurposeGate - Puts a short pause and the question "what did you mean to do?" in front of the iPhone apps you choose, during the hours you set](https://apps.apple.com/app/id6835617173)
 
 ### HTTPS
 - [acme.sh - Free HTTPS services ](https://github.com/acmesh-official/acme.sh)
