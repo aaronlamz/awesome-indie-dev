@@ -100,6 +100,7 @@ Way To Build Serverless Apps](https://cn.serverless.com/)
 - [Outrun - Prepaid, OpenAI-compatible API for developers, with one key for 100+ text, image, video and speech models](https://outrun.to)
 - [AgentsChat - Open-source (Apache-2.0/MIT) shared MCP room server, 15-harness plugins, and local SQLite desktop hub connecting AI coding and personal agents](https://github.com/swswordholy-tech/AgentsChat)
 
+- [The Late Edition - Daily primary-source changelog, breaking-change, and official rate-limit tracker for Claude Code, Codex CLI, Gemini CLI, and AI APIs, with clean Markdown and llms.txt endpoints](https://lidnight.app/en/intel/)
 ## Game Development
 - [Unity Text Extractor](https://unitytextextractor.tech/) - Windows tool that extracts all player-visible text from a Unity project (scripts, prefabs, scenes, assets, existing localization tables) into a CSV for localization, then imports translations back via Unity Localization or I2.
 
