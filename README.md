@@ -101,6 +101,7 @@ Way To Build Serverless Apps](https://cn.serverless.com/)
 - [AgentsChat - Open-source (Apache-2.0/MIT) shared MCP room server, 15-harness plugins, and local SQLite desktop hub connecting AI coding and personal agents](https://github.com/swswordholy-tech/AgentsChat)
 
 - [The Late Edition - Daily primary-source changelog, breaking-change, and official rate-limit tracker for Claude Code, Codex CLI, Gemini CLI, and AI APIs, with clean Markdown and llms.txt endpoints](https://lidnight.app/en/intel/)
+- [MarketScope MCP - Remote Streamable HTTP MCP server and REST API for live market intelligence across 475k+ digital products (52 stores), 31.6k commercial SaaS pricing pages, and 8M+ app store listings; 2 free calls/day without an API key](https://marketscope.windseed.app/#pricing)
 ## Game Development
 - [Unity Text Extractor](https://unitytextextractor.tech/) - Windows tool that extracts all player-visible text from a Unity project (scripts, prefabs, scenes, assets, existing localization tables) into a CSV for localization, then imports translations back via Unity Localization or I2.
 
