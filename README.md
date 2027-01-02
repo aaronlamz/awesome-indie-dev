@@ -99,6 +99,7 @@ Way To Build Serverless Apps](https://cn.serverless.com/)
 - [YouTube Transcript Scraper (Apify) - Unofficial API and hosted MCP tool that returns timestamped transcripts of YouTube videos and channels as JSON, billed per video](https://apify.com/johnvc/youtubetranscripts)
 - [Outrun - Prepaid, OpenAI-compatible API for developers, with one key for 100+ text, image, video and speech models](https://outrun.to)
 - [AgentsChat - Open-source (Apache-2.0/MIT) shared MCP room server, 15-harness plugins, and local SQLite desktop hub connecting AI coding and personal agents](https://github.com/swswordholy-tech/AgentsChat)
+- [Proxy Workbench MCP Status - Free, open-source local stdio MCP server for coding agents to inspect proxy-pool health, gateway and job status during network troubleshooting; read-only by default](https://github.com/DavidVoitenko/proxy-workbench/blob/v4.7.0/docs/automation/mcp-status.md)
 
 - [The Late Edition - Daily primary-source changelog, breaking-change, and official rate-limit tracker for Claude Code, Codex CLI, Gemini CLI, and AI APIs, with clean Markdown and llms.txt endpoints](https://lidnight.app/en/intel/)
 ## Game Development
